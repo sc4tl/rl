@@ -1,0 +1,6 @@
+build/
+build-*/
+.venv/
+results/
+.ipynb_checkpoints/
+.DS_Store
